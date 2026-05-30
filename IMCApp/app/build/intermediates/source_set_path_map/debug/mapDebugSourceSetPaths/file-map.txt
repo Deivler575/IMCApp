@@ -1,0 +1,53 @@
+com.example.imcapp-animation-release-0 C:\Users\Deivler575\.gradle\caches\8.13\transforms\01f56a2b48746ad60303dc6d7fc5cc3e\transformed\animation-release\res
+com.example.imcapp-foundation-release-1 C:\Users\Deivler575\.gradle\caches\8.13\transforms\0a1b784a43597d733433e894a7064048\transformed\foundation-release\res
+com.example.imcapp-navigation-common-ktx-2.7.7-2 C:\Users\Deivler575\.gradle\caches\8.13\transforms\0a782d72ce1332de8625aac49ed78829\transformed\navigation-common-ktx-2.7.7\res
+com.example.imcapp-profileinstaller-1.3.1-3 C:\Users\Deivler575\.gradle\caches\8.13\transforms\0d11cc13ae5a75333137a533cf007b90\transformed\profileinstaller-1.3.1\res
+com.example.imcapp-core-ktx-1.13.1-4 C:\Users\Deivler575\.gradle\caches\8.13\transforms\12c52901aad84fe6204768f8e2e8726a\transformed\core-ktx-1.13.1\res
+com.example.imcapp-ui-text-release-5 C:\Users\Deivler575\.gradle\caches\8.13\transforms\17aa5a0f6e781d9c6b1340f3c02d9409\transformed\ui-text-release\res
+com.example.imcapp-annotation-experimental-1.4.0-6 C:\Users\Deivler575\.gradle\caches\8.13\transforms\1843b9a49548700f60ebd74f80176e7d\transformed\annotation-experimental-1.4.0\res
+com.example.imcapp-runtime-saveable-release-7 C:\Users\Deivler575\.gradle\caches\8.13\transforms\1f9cc9f5534475894ae5870349fc8943\transformed\runtime-saveable-release\res
+com.example.imcapp-navigation-compose-2.7.7-8 C:\Users\Deivler575\.gradle\caches\8.13\transforms\2433664485e9131a049beee8e2913a97\transformed\navigation-compose-2.7.7\res
+com.example.imcapp-activity-compose-1.9.0-9 C:\Users\Deivler575\.gradle\caches\8.13\transforms\37a4bf815f74921332897c8087b0b9d9\transformed\activity-compose-1.9.0\res
+com.example.imcapp-material-ripple-release-10 C:\Users\Deivler575\.gradle\caches\8.13\transforms\39d674ecc51369751e636fef0d5983e3\transformed\material-ripple-release\res
+com.example.imcapp-navigation-runtime-ktx-2.7.7-11 C:\Users\Deivler575\.gradle\caches\8.13\transforms\405d40942d6b815b4daf121a728cc361\transformed\navigation-runtime-ktx-2.7.7\res
+com.example.imcapp-ui-unit-release-12 C:\Users\Deivler575\.gradle\caches\8.13\transforms\4d13d5438edb0b6c699f46ee0d4af99e\transformed\ui-unit-release\res
+com.example.imcapp-ui-geometry-release-13 C:\Users\Deivler575\.gradle\caches\8.13\transforms\5004b59637dd12f4f889728d32131050\transformed\ui-geometry-release\res
+com.example.imcapp-ui-tooling-release-14 C:\Users\Deivler575\.gradle\caches\8.13\transforms\560aafa0d93eff8d51152aa0a6c70d67\transformed\ui-tooling-release\res
+com.example.imcapp-lifecycle-runtime-ktx-release-15 C:\Users\Deivler575\.gradle\caches\8.13\transforms\568a57ba636829feeccab14b5cce07c7\transformed\lifecycle-runtime-ktx-release\res
+com.example.imcapp-material3-release-16 C:\Users\Deivler575\.gradle\caches\8.13\transforms\60c5f19dea78a17463ecda3625a268c1\transformed\material3-release\res
+com.example.imcapp-animation-core-release-17 C:\Users\Deivler575\.gradle\caches\8.13\transforms\666798386392fbd4e76c308a2276127e\transformed\animation-core-release\res
+com.example.imcapp-foundation-layout-release-18 C:\Users\Deivler575\.gradle\caches\8.13\transforms\6d1a06fa3aa6a90d21877f7cf0044c7d\transformed\foundation-layout-release\res
+com.example.imcapp-material-release-19 C:\Users\Deivler575\.gradle\caches\8.13\transforms\6e025457c848f8e894ffb44f39b77edd\transformed\material-release\res
+com.example.imcapp-lifecycle-viewmodel-ktx-2.8.0-20 C:\Users\Deivler575\.gradle\caches\8.13\transforms\77b84fa670966c8a6b82830dd36a44ed\transformed\lifecycle-viewmodel-ktx-2.8.0\res
+com.example.imcapp-savedstate-ktx-1.2.1-21 C:\Users\Deivler575\.gradle\caches\8.13\transforms\7886f721063aa2f532a5866df5c89d5f\transformed\savedstate-ktx-1.2.1\res
+com.example.imcapp-emoji2-1.3.0-22 C:\Users\Deivler575\.gradle\caches\8.13\transforms\7f8b264092883e47d3f40676e9665345\transformed\emoji2-1.3.0\res
+com.example.imcapp-ui-release-23 C:\Users\Deivler575\.gradle\caches\8.13\transforms\8419711a6cf63e413fabac00ea3ddc9a\transformed\ui-release\res
+com.example.imcapp-material-icons-core-release-24 C:\Users\Deivler575\.gradle\caches\8.13\transforms\8bbfde3dd371dd59a319fcdd7b39060d\transformed\material-icons-core-release\res
+com.example.imcapp-lifecycle-viewmodel-savedstate-2.8.0-25 C:\Users\Deivler575\.gradle\caches\8.13\transforms\8d41f13e0ddc9b4d394c7f400a23b227\transformed\lifecycle-viewmodel-savedstate-2.8.0\res
+com.example.imcapp-lifecycle-viewmodel-compose-release-26 C:\Users\Deivler575\.gradle\caches\8.13\transforms\911718ac327d2d40203eaec547c054fb\transformed\lifecycle-viewmodel-compose-release\res
+com.example.imcapp-lifecycle-process-2.8.0-27 C:\Users\Deivler575\.gradle\caches\8.13\transforms\91385290f6b8c45f5941cbaf5737dc9d\transformed\lifecycle-process-2.8.0\res
+com.example.imcapp-ui-graphics-release-28 C:\Users\Deivler575\.gradle\caches\8.13\transforms\94832d887f1ade818026045e1f74170c\transformed\ui-graphics-release\res
+com.example.imcapp-lifecycle-viewmodel-release-29 C:\Users\Deivler575\.gradle\caches\8.13\transforms\968a39e43d89a7e4cc503e7e7f51a8a6\transformed\lifecycle-viewmodel-release\res
+com.example.imcapp-ui-util-release-30 C:\Users\Deivler575\.gradle\caches\8.13\transforms\96ae98f388c970a2b06c3ad5ca59520e\transformed\ui-util-release\res
+com.example.imcapp-ui-tooling-preview-release-31 C:\Users\Deivler575\.gradle\caches\8.13\transforms\bad5f426768f42f59728fc69c65f5e11\transformed\ui-tooling-preview-release\res
+com.example.imcapp-navigation-runtime-2.7.7-32 C:\Users\Deivler575\.gradle\caches\8.13\transforms\bb2c4c776c0c29464d86f1e1757f9203\transformed\navigation-runtime-2.7.7\res
+com.example.imcapp-startup-runtime-1.1.1-33 C:\Users\Deivler575\.gradle\caches\8.13\transforms\bca2b4bad00e66ba29da28fa66693647\transformed\startup-runtime-1.1.1\res
+com.example.imcapp-ui-tooling-data-release-34 C:\Users\Deivler575\.gradle\caches\8.13\transforms\c47d88b1a8505f9fcf7fcbf07ca776e4\transformed\ui-tooling-data-release\res
+com.example.imcapp-runtime-release-35 C:\Users\Deivler575\.gradle\caches\8.13\transforms\c4aa37bfda33bceea781109fe3fade06\transformed\runtime-release\res
+com.example.imcapp-activity-1.9.0-36 C:\Users\Deivler575\.gradle\caches\8.13\transforms\c7aca437cc7dfb2ce8d446483bbfaff6\transformed\activity-1.9.0\res
+com.example.imcapp-navigation-common-2.7.7-37 C:\Users\Deivler575\.gradle\caches\8.13\transforms\cace4ff805d300e472efc79b51135137\transformed\navigation-common-2.7.7\res
+com.example.imcapp-core-1.13.1-38 C:\Users\Deivler575\.gradle\caches\8.13\transforms\cd7fb4dd9fafa46eaf1b9b609bd4df35\transformed\core-1.13.1\res
+com.example.imcapp-ui-test-manifest-1.6.7-39 C:\Users\Deivler575\.gradle\caches\8.13\transforms\db84844e8d266b6de0b8ca08b823b3d0\transformed\ui-test-manifest-1.6.7\res
+com.example.imcapp-lifecycle-livedata-core-2.8.0-40 C:\Users\Deivler575\.gradle\caches\8.13\transforms\e01a877f9c02077b1704a7d58f38195e\transformed\lifecycle-livedata-core-2.8.0\res
+com.example.imcapp-core-runtime-2.2.0-41 C:\Users\Deivler575\.gradle\caches\8.13\transforms\e55215b0bb8cd464e981afec3a2452da\transformed\core-runtime-2.2.0\res
+com.example.imcapp-lifecycle-runtime-release-42 C:\Users\Deivler575\.gradle\caches\8.13\transforms\e8e69055c4bfffd9a4320284a71f8aba\transformed\lifecycle-runtime-release\res
+com.example.imcapp-customview-poolingcontainer-1.0.0-43 C:\Users\Deivler575\.gradle\caches\8.13\transforms\f04f3fc43bdce0be42b732a601eba41e\transformed\customview-poolingcontainer-1.0.0\res
+com.example.imcapp-savedstate-1.2.1-44 C:\Users\Deivler575\.gradle\caches\8.13\transforms\f8a9b919fafc629aae9a5cbf27df7542\transformed\savedstate-1.2.1\res
+com.example.imcapp-activity-ktx-1.9.0-45 C:\Users\Deivler575\.gradle\caches\8.13\transforms\fbb684e6a73e75e92934a1ea77579b8b\transformed\activity-ktx-1.9.0\res
+com.example.imcapp-resValues-46 C:\Users\Deivler575\Downloads\Nueva carpeta (3)\IMCApp_JetpackCompose\IMCApp\app\build\generated\res\resValues\debug
+com.example.imcapp-updated_navigation_xml-47 C:\Users\Deivler575\Downloads\Nueva carpeta (3)\IMCApp_JetpackCompose\IMCApp\app\build\generated\updated_navigation_xml\debug
+com.example.imcapp-packageDebugResources-48 C:\Users\Deivler575\Downloads\Nueva carpeta (3)\IMCApp_JetpackCompose\IMCApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.imcapp-packageDebugResources-49 C:\Users\Deivler575\Downloads\Nueva carpeta (3)\IMCApp_JetpackCompose\IMCApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.imcapp-debug-50 C:\Users\Deivler575\Downloads\Nueva carpeta (3)\IMCApp_JetpackCompose\IMCApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.imcapp-debug-51 C:\Users\Deivler575\Downloads\Nueva carpeta (3)\IMCApp_JetpackCompose\IMCApp\app\src\debug\res
+com.example.imcapp-main-52 C:\Users\Deivler575\Downloads\Nueva carpeta (3)\IMCApp_JetpackCompose\IMCApp\app\src\main\res
